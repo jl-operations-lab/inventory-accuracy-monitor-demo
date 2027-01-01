@@ -1,0 +1,7 @@
+{
+  "descripcion": "M-02. Dos monedas en el mismo plan.",
+  "rechazado": {
+    "archivo": "plan",
+    "columna": "currency"
+  }
+}

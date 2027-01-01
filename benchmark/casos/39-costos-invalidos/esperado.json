@@ -1,0 +1,82 @@
+{
+  "descripcion": "AUD-02. Un costo no numérico y uno negativo se informan y dejan el valor en N/D. Los demás indicadores no cambian y la prioridad es por cantidad.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "2",
+      "denominador": "4"
+    },
+    "ira": {
+      "numerador": "2",
+      "denominador": "4"
+    },
+    "ila_estricto": {
+      "numerador": "2",
+      "denominador": "4"
+    },
+    "ila": {
+      "numerador": "2",
+      "denominador": "4"
+    },
+    "cumplimiento": {
+      "numerador": "4",
+      "denominador": "4"
+    },
+    "avance_registros": {
+      "numerador": "4",
+      "denominador": "4"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "28",
+        "denominador": "35"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "correcto",
+    "W1|A02|P002|L02": "diferencia_de_cantidad",
+    "W1|A03|P003|L03": "correcto",
+    "W1|A04|P004|L04": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A03": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A04": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [
+    2,
+    4
+  ],
+  "fuera_del_plan": [],
+  "prioridad": [
+    {
+      "registro": "W1|A04|P004|L04",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W1|A02|P002|L02",
+      "nivel": "alta"
+    }
+  ]
+}

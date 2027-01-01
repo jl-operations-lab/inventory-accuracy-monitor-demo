@@ -1,0 +1,5 @@
+warehouse,location,sku,lot,uom,counted_qty,count_date,stock_status
+W1,A01,P001,L01,UN,6,2026-12-30,LIBRE
+W1,A01,P001,L01,UN,9,2026-12-30,BLOQ
+W1,B01,P001,L01,UN,8,2026-12-30,LIBRE
+W1,B01,P001,L01,UN,2,2026-12-30,BLOQ

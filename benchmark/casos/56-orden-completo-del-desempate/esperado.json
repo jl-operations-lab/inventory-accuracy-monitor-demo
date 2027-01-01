@@ -1,0 +1,92 @@
+{
+  "descripcion": "BEN-01. Seis faltantes iguales, sin costo. Cada par consecutivo se decide por un criterio: posición, SKU, lote, almacén y HU.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "6"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "6"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "3"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "3"
+    },
+    "cumplimiento": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "avance_registros": {
+      "numerador": "6",
+      "denominador": "6"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "6",
+        "denominador": "12"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W2|A01|P002|L02|HU2": "diferencia_de_cantidad",
+    "W2|B01|P001|L02|HU2": "diferencia_de_cantidad",
+    "W2|B01|P002|L01|HU2": "diferencia_de_cantidad",
+    "W1|B01|P002|L02|HU2": "diferencia_de_cantidad",
+    "W2|B01|P002|L02|HU1": "diferencia_de_cantidad",
+    "W2|B01|P002|L02|HU3": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|B01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W2|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W2|B01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "prioridad": [
+    {
+      "registro": "W2|A01|P002|L02|HU2",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W2|B01|P001|L02|HU2",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W2|B01|P002|L01|HU2",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W1|B01|P002|L02|HU2",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W2|B01|P002|L02|HU1",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W2|B01|P002|L02|HU3",
+      "nivel": "media"
+    }
+  ]
+}

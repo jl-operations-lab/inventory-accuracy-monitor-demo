@@ -1,0 +1,116 @@
+{
+  "descripcion": "M-03. Dos líneas del mismo registro son un duplicado: cuentan para ambas y no entran en el IRA de ninguna.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "cumplimiento": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "avance_registros": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "exactitud_unidades": {},
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "en_cuarentena"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [
+    {
+      "archivo": "conteo",
+      "fila": 2,
+      "motivo": "clave_duplicada",
+      "columna": null
+    },
+    {
+      "archivo": "conteo",
+      "fila": 3,
+      "motivo": "clave_duplicada",
+      "columna": null
+    }
+  ],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "diferencias": {
+    "cantidad": {},
+    "valor": {
+      "sobrantes": null,
+      "faltantes": null,
+      "neta": null,
+      "absoluta": null
+    },
+    "cobertura": {
+      "sobrantes": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "faltantes": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "neta": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "absoluta": {
+        "numerador": "0",
+        "denominador": "0"
+      }
+    },
+    "moneda": null
+  },
+  "inventaristas": {
+    "counter_id": [
+      {
+        "codigo": "ANA",
+        "contados": 1,
+        "posiciones": 1,
+        "evaluados": 0,
+        "correctos": 0,
+        "correctos_estricto": 0
+      },
+      {
+        "codigo": "LUZ",
+        "contados": 1,
+        "posiciones": 1,
+        "evaluados": 0,
+        "correctos": 0,
+        "correctos_estricto": 0
+      }
+    ],
+    "team_id": null
+  },
+  "atributos": {
+    "W1|A01|P001|L01": {
+      "lot": "sin_declarar",
+      "expiry": "sin_declarar"
+    }
+  },
+  "atributos_no_determinados": {},
+  "lotes_ignorados": []
+}

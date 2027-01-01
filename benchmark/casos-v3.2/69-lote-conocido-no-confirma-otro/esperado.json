@@ -1,0 +1,113 @@
+{
+  "descripcion": "V32-01. Contar L08 no da por inspeccionado el registro del mismo SKU que no tiene lote.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ira": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "cumplimiento": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "avance_registros": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "20",
+        "denominador": "20"
+      }
+    },
+    "exactitud_valor": {
+      "numerador": "40",
+      "denominador": "40"
+    }
+  },
+  "registros": {
+    "W1|A01|P001|": "en_cuarentena",
+    "W1|A01|P001|L08": "correcto"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "parcial",
+      "ila": null,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [
+    {
+      "archivo": "sistema",
+      "fila": 2,
+      "motivo": "atributo_ausente",
+      "columna": "lot"
+    }
+  ],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "diferencias": {
+    "cantidad": {
+      "UN": {
+        "sobrantes": "0",
+        "faltantes": "0",
+        "neta": "0",
+        "absoluta": "0"
+      }
+    },
+    "valor": {
+      "sobrantes": "0",
+      "faltantes": "0",
+      "neta": "0",
+      "absoluta": "0"
+    },
+    "cobertura": {
+      "sobrantes": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "faltantes": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "neta": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "absoluta": {
+        "numerador": "0",
+        "denominador": "0"
+      }
+    },
+    "moneda": null
+  },
+  "inventaristas": {
+    "counter_id": null,
+    "team_id": null
+  },
+  "atributos": {
+    "W1|A01|P001|": {
+      "lot": "si",
+      "expiry": "sin_declarar"
+    },
+    "W1|A01|P001|L08": {
+      "lot": "si",
+      "expiry": "sin_declarar"
+    }
+  },
+  "atributos_no_determinados": {},
+  "lotes_ignorados": []
+}

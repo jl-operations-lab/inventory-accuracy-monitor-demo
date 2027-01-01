@@ -1,0 +1,4 @@
+warehouse,location,sku,lot,uom,counted_qty,count_date,expiry_date
+W1,A01,P001,L01,UN,10,2026-12-30,2027-06-30
+W1,A01,P009,,UN,3,2026-12-30,
+W1,A01,P001,L05,UN,2,2026-12-30,2027-08-31

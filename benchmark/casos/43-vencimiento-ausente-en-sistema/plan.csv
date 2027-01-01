@@ -1,0 +1,6 @@
+plan_id,cutoff_date,warehouse,location,inspection_status,no_movements_confirmed,verify_expiry
+PLAN-43,2026-12-30,W1,A01,completa,si,si
+PLAN-43,2026-12-30,W1,A02,completa,si,si
+PLAN-43,2026-12-30,W1,A03,pendiente,si,si
+PLAN-43,2026-12-30,W1,A04,completa,si,si
+PLAN-43,2026-12-30,W1,A05,completa,si,si

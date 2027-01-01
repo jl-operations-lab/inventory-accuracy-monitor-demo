@@ -1,0 +1,7 @@
+{
+  "descripcion": "AUD-04. A01 aparece dos veces en el plan, como completa y como pendiente. Se rechaza completo.",
+  "rechazado": {
+    "archivo": "plan",
+    "columna": "location"
+  }
+}

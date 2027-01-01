@@ -1,0 +1,7 @@
+{
+  "descripcion": "M-01. Un SKU del plan exige vencimiento y el conteo no trae la columna.",
+  "rechazado": {
+    "archivo": "conteo",
+    "columna": "expiry_date"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "descripcion": "El conteo confirma cero en L01 y encuentra L02.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "cumplimiento": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "avance_registros": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "0",
+        "denominador": "40"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "diferencia_de_cantidad",
+    "W1|A01|P001|L02": "hallazgo_no_registrado"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [
+    {
+      "tipo": "entre_lotes",
+      "grupo": "W1|A01|P001|UN",
+      "k": "20",
+      "provisional": false
+    }
+  ],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

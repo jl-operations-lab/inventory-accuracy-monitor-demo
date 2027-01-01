@@ -1,0 +1,7 @@
+{
+  "descripcion": "AUD-04. El archivo mezcla dos planes.",
+  "rechazado": {
+    "archivo": "plan",
+    "columna": "plan_id"
+  }
+}

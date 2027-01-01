@@ -1,0 +1,59 @@
+{
+  "descripcion": "P002 está solo en el sistema: no es faltante. P009 está solo en el conteo: baja el ILA y no entra en el IRA.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "ira": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "cumplimiento": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "avance_registros": {
+      "numerador": "2",
+      "denominador": "3"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "18",
+        "denominador": "20"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "correcto",
+    "W1|A01|P002|L02": "no_contado",
+    "W1|A02|P003|L03": "correcto",
+    "W1|A02|P009|L09": "hallazgo_no_registrado"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "parcial",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

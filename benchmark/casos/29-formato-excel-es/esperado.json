@@ -1,0 +1,51 @@
+{
+  "descripcion": "Punto y coma, coma decimal y Windows-1252, con una ubicación acentuada.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "cumplimiento": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "avance_registros": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "exactitud_unidades": {
+      "KG": {
+        "numerador": "1.25",
+        "denominador": "1.5"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|Ñ01|P001|L01": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|Ñ01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

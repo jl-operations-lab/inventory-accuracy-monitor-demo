@@ -1,0 +1,57 @@
+{
+  "descripcion": "Ejemplo del hallazgo IAM-04: A01 no contiene un sobrante físico, así que no hay compensación.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "2"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "2"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "2"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "2"
+    },
+    "cumplimiento": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "avance_registros": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "10",
+        "denominador": "20"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "saldo_negativo",
+    "W1|B01|P001|L01": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|B01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

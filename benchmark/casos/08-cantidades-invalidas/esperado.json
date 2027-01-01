@@ -1,0 +1,107 @@
+{
+  "descripcion": "Cantidad nula, texto, conteo negativo, cuatro decimales y formato SAP con signo al final.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ira": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ila_estricto": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ila": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "cumplimiento": {
+      "numerador": "6",
+      "denominador": "6"
+    },
+    "avance_registros": {
+      "numerador": "6",
+      "denominador": "6"
+    },
+    "exactitud_unidades": {
+      "KG": {
+        "numerador": "2.125",
+        "denominador": "2.125"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "en_cuarentena",
+    "W1|A02|P002|L02": "en_cuarentena",
+    "W1|A03|P003|L03": "en_cuarentena",
+    "W1|A04|P004|L04": "en_cuarentena",
+    "W1|A05|P005|L05": "en_cuarentena",
+    "W1|A06|P006|L06": "correcto"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A03": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A04": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A05": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A06": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [
+    {
+      "archivo": "conteo",
+      "fila": 2,
+      "motivo": "cantidad_nula"
+    },
+    {
+      "archivo": "sistema",
+      "fila": 3,
+      "motivo": "cantidad_no_numerica"
+    },
+    {
+      "archivo": "conteo",
+      "fila": 4,
+      "motivo": "conteo_negativo"
+    },
+    {
+      "archivo": "conteo",
+      "fila": 5,
+      "motivo": "mas_de_tres_decimales"
+    },
+    {
+      "archivo": "sistema",
+      "fila": 6,
+      "motivo": "cantidad_no_numerica"
+    }
+  ],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

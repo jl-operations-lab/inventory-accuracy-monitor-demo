@@ -1,0 +1,65 @@
+{
+  "descripcion": "AUD-01. A01 cruza 100 unidades entre sus propias HU: eso no es un error de ubicación. Con B01 solo se puede compensar 1.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "3"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "3"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "2"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "2"
+    },
+    "cumplimiento": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "avance_registros": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "1",
+        "denominador": "202"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01|HU1": "diferencia_de_cantidad",
+    "W1|A01|P001|L01|HU2": "diferencia_de_cantidad",
+    "W1|B01|P001|L01|HU3": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|B01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [
+    {
+      "tipo": "entre_posiciones",
+      "grupo": "W1|P001|L01|UN",
+      "k": "1",
+      "provisional": false
+    }
+  ],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

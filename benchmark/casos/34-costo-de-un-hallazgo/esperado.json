@@ -1,0 +1,70 @@
+{
+  "descripcion": "El hallazgo toma el costo que el sistema da a ese SKU: 4 x 5 = 20 y 3 x 5 = 15. Los costos son simulados.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "2"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "2"
+    },
+    "cumplimiento": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "avance_registros": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "6",
+        "denominador": "13"
+      }
+    },
+    "exactitud_valor": {
+      "numerador": "30",
+      "denominador": "65"
+    }
+  },
+  "registros": {
+    "W1|A01|P001|L01": "diferencia_de_cantidad",
+    "W1|A02|P001|L02": "hallazgo_no_registrado"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "prioridad": [
+    {
+      "registro": "W1|A01|P001|L01",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W1|A02|P001|L02",
+      "nivel": "alta"
+    }
+  ]
+}

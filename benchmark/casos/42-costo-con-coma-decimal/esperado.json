@@ -1,0 +1,60 @@
+{
+  "descripcion": "AUD-02. Con punto y coma, el costo admite coma decimal, igual que la cantidad.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "cumplimiento": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "avance_registros": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "8",
+        "denominador": "10"
+      }
+    },
+    "exactitud_valor": {
+      "numerador": "20",
+      "denominador": "25"
+    }
+  },
+  "registros": {
+    "W1|A01|P001|L01": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "prioridad": [
+    {
+      "registro": "W1|A01|P001|L01",
+      "nivel": "alta"
+    }
+  ]
+}

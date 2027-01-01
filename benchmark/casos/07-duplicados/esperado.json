@@ -1,0 +1,85 @@
+{
+  "descripcion": "Clave repetida en el sistema (A01) y en el conteo (A02). Ninguna se suma ni se elige.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "ira": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "ila_estricto": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ila": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "cumplimiento": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "avance_registros": {
+      "numerador": "4",
+      "denominador": "4"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "10",
+        "denominador": "10"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "en_cuarentena",
+    "W1|A01|P002|L02": "correcto",
+    "W1|A02|P003|L03": "en_cuarentena",
+    "W1|A03|P004|L04": "correcto"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A03": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [
+    {
+      "archivo": "sistema",
+      "fila": 2,
+      "motivo": "clave_duplicada"
+    },
+    {
+      "archivo": "sistema",
+      "fila": 3,
+      "motivo": "clave_duplicada"
+    },
+    {
+      "archivo": "conteo",
+      "fila": 4,
+      "motivo": "clave_duplicada"
+    },
+    {
+      "archivo": "conteo",
+      "fila": 5,
+      "motivo": "clave_duplicada"
+    }
+  ],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

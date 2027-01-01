@@ -1,0 +1,60 @@
+{
+  "descripcion": "Primer ejemplo de JL: IRA 80%, ILA 50%.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "4",
+      "denominador": "5"
+    },
+    "ira": {
+      "numerador": "4",
+      "denominador": "5"
+    },
+    "ila_estricto": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ila": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "cumplimiento": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "avance_registros": {
+      "numerador": "5",
+      "denominador": "5"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "49",
+        "denominador": "50"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A-01|P001|L01": "correcto",
+    "W1|A-01|P002|L02": "correcto",
+    "W1|A-01|P003|L03": "diferencia_de_cantidad",
+    "W1|A-02|P004|L04": "correcto",
+    "W1|A-02|P005|L05": "correcto"
+  },
+  "posiciones": {
+    "W1|A-01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A-02": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

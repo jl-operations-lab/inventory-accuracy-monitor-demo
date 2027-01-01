@@ -1,0 +1,1964 @@
+{
+  "descripcion": "Demostración con datos simulados sobre un catálogo real. No representa un almacén real.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "145",
+      "denominador": "171"
+    },
+    "ira": {
+      "numerador": "145",
+      "denominador": "171"
+    },
+    "ila_estricto": {
+      "numerador": "71",
+      "denominador": "100"
+    },
+    "ila": {
+      "numerador": "71",
+      "denominador": "100"
+    },
+    "cumplimiento": {
+      "numerador": "103",
+      "denominador": "120"
+    },
+    "avance_registros": {
+      "numerador": "174",
+      "denominador": "201"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "10133",
+        "denominador": "10723"
+      }
+    },
+    "exactitud_valor": {
+      "numerador": "134507.14",
+      "denominador": "143604.48"
+    }
+  },
+  "registros": {
+    "W1|A-03|21985|L03": "correcto",
+    "W1|A-03|22083|L02": "correcto",
+    "W1|A-03|22111|L02": "correcto",
+    "W1|A-04|22086|L03": "diferencia_de_cantidad",
+    "W1|A-04|82483|L02": "correcto",
+    "W1|A-05|21232|L03": "correcto",
+    "W1|A-05|21481|L02": "correcto",
+    "W1|A-06|21479|L03": "atributo_incorrecto",
+    "W1|A-07|21429|L03": "correcto",
+    "W1|A-08|82482|L01": "correcto",
+    "W1|A-09|21479|L02": "correcto",
+    "W1|A-09|22083|L02": "correcto",
+    "W1|A-10|22356|L03": "correcto",
+    "W1|A-11|20914|L01": "correcto",
+    "W1|A-11|48138|L01": "correcto",
+    "W1|A-11|84992|L02": "correcto",
+    "W1|A-12|21985|L01": "correcto",
+    "W1|A-13|21535|L03": "diferencia_de_cantidad",
+    "W1|A-14|21985|L01": "diferencia_de_cantidad",
+    "W1|A-15|37503|L02": "correcto",
+    "W1|A-15|84992|L02": "correcto",
+    "W1|A-16|21523|L01": "correcto",
+    "W1|A-16|21535|L02": "diferencia_de_cantidad",
+    "W1|A-17|20754|L01": "diferencia_de_cantidad",
+    "W1|A-18|21181|L02": "correcto",
+    "W1|A-18|22114|L03": "correcto",
+    "W1|A-19|22196|L02": "correcto",
+    "W1|A-20|21790|L02": "correcto",
+    "W1|A-20|84879|L03": "diferencia_de_cantidad",
+    "W1|A-21|21755|L01": "correcto",
+    "W1|A-21|22086|L03": "hallazgo_no_registrado",
+    "W1|A-21|22125|L01": "correcto",
+    "W1|A-22|21181|L01": "correcto",
+    "W1|A-22|21843|L03": "correcto",
+    "W1|A-23|21755|L03": "saldo_negativo",
+    "W1|A-23|82486|L01": "diferencia_de_cantidad",
+    "W1|A-23|82486|L09": "hallazgo_no_registrado",
+    "W1|A-24|20754|L02": "correcto",
+    "W1|A-24|22352|L02": "correcto",
+    "W1|B-01|22112|L01": "correcto",
+    "W1|B-01|22114|L01": "correcto",
+    "W1|B-02|21175|L01": "correcto",
+    "W1|B-03|20685|L02": "correcto",
+    "W1|B-03|21790|L02": "correcto",
+    "W1|B-03|22356|L03": "correcto",
+    "W1|B-04|21232|L01": "diferencia_de_cantidad",
+    "W1|B-05|20724|L03": "correcto",
+    "W1|B-05|22125|L01": "correcto",
+    "W1|B-05|22147|L03": "correcto",
+    "W1|B-06|21485|L02": "correcto",
+    "W1|B-06|84050|L03": "correcto",
+    "W1|B-06|84378|L01": "correcto",
+    "W1|B-07|20914|L02": "correcto",
+    "W1|B-07|21790|L01": "correcto",
+    "W1|B-07|82483|L02": "correcto",
+    "W1|B-08|20754|L03": "correcto",
+    "W1|B-08|22348|L02": "diferencia_de_cantidad",
+    "W1|B-09|22138|L03": "correcto",
+    "W1|B-09|22348|L02": "correcto",
+    "W1|B-10|21181|L03": "correcto",
+    "W1|B-10|21479|L03": "correcto",
+    "W1|B-10|84050|L03": "correcto",
+    "W1|B-11|21843|L01": "diferencia_de_cantidad",
+    "W1|B-11|22196|L03": "correcto",
+    "W1|B-12|21790|L03": "correcto",
+    "W1|B-13|21791|L02": "correcto",
+    "W1|B-13|22196|L03": "correcto",
+    "W1|B-13|84836|L01": "correcto",
+    "W1|B-14|21479|L01": "correcto",
+    "W1|B-14|21931|L02": "hallazgo_no_registrado",
+    "W1|B-14|82483|L01": "correcto",
+    "W1|B-16|84050|L03": "correcto",
+    "W1|B-16|84946|L01": "diferencia_de_cantidad",
+    "W1|B-16|84946|L09": "hallazgo_no_registrado",
+    "W1|B-17|22196|L01": "correcto",
+    "W1|B-17|48187|L02": "correcto",
+    "W1|B-18|48138|L02": "correcto",
+    "W1|B-18|84992|L03": "correcto",
+    "W1|B-19|21181|L03": "correcto",
+    "W1|B-19|21843|L01": "correcto",
+    "W1|B-19|84378|L03": "correcto",
+    "W1|B-20|21217|L03": "correcto",
+    "W1|B-21|82483|L02": "no_conciliable",
+    "W1|B-22|82482|L02": "correcto",
+    "W1|B-23|21533|L02": "correcto",
+    "W1|B-23|21733|L02": "correcto",
+    "W1|B-23|84879|L03": "correcto",
+    "W1|B-24|21733|L02": "correcto",
+    "W1|B-24|22125|L02": "correcto",
+    "W1|C-01|21034|L02": "correcto",
+    "W1|C-01|21533|L02": "correcto",
+    "W1|C-02|84879|L03": "correcto",
+    "W1|C-03|21485|L03": "correcto",
+    "W1|C-03|22355|L02": "correcto",
+    "W1|C-04|20724|L03": "correcto",
+    "W1|C-04|22139|L01": "correcto",
+    "W1|C-05|20685|L02": "correcto",
+    "W1|C-06|21622|L02": "correcto",
+    "W1|C-06|21843|L01": "correcto",
+    "W1|C-08|21755|L02": "correcto",
+    "W1|C-09|84378|L03": "correcto",
+    "W1|C-10|84378|L03": "no_conciliable",
+    "W1|C-11|21790|L03": "correcto",
+    "W1|C-12|21533|L02": "no_contado",
+    "W1|C-13|21181|L03": "correcto",
+    "W1|C-13|22355|L02": "diferencia_de_cantidad",
+    "W1|C-14|20724|L01": "correcto",
+    "W1|C-14|21481|L03": "diferencia_de_cantidad",
+    "W1|C-15|21790|L02": "correcto",
+    "W1|C-15|84946|L03": "correcto",
+    "W1|C-16|21985|L01": "diferencia_de_cantidad",
+    "W1|C-17|21755|L03": "diferencia_de_cantidad",
+    "W1|C-18|82483|L02": "correcto",
+    "W1|C-19|21080|L02": "diferencia_de_cantidad",
+    "W1|C-19|21217|L01": "correcto",
+    "W1|C-19|22149|L01": "correcto",
+    "W1|C-20|21181|L02": "diferencia_de_cantidad",
+    "W1|C-20|21181|L09": "hallazgo_no_registrado",
+    "W1|C-20|21479|L03": "correcto",
+    "W1|C-21|22086|L01": "diferencia_de_cantidad",
+    "W1|C-22|21034|L03": "correcto",
+    "W1|C-22|22147|L01": "correcto",
+    "W1|C-22|48187|L02": "correcto",
+    "W1|C-23|21217|L03": "correcto",
+    "W1|C-23|84836|L02": "correcto",
+    "W1|C-24|21533|L01": "correcto",
+    "W1|D-01|21481|L03": "no_contado",
+    "W1|D-02|21931|L02": "diferencia_de_cantidad",
+    "W1|D-03|21212|L01": "correcto",
+    "W1|D-03|21479|L01": "correcto",
+    "W1|D-03|22196|L02": "correcto",
+    "W1|D-04|20724|L03": "correcto",
+    "W1|D-04|22348|L03": "correcto",
+    "W1|D-05|22086|L01": "correcto",
+    "W1|D-05|84836|L01": "correcto",
+    "W1|D-07|22138|L03": "no_contado",
+    "W1|D-07|22149|L02": "correcto",
+    "W1|D-08|21527|L01": "correcto",
+    "W1|D-08|22112|L01": "correcto",
+    "W1|D-08|22356|L01": "correcto",
+    "W1|D-09|21790|L02": "diferencia_de_cantidad",
+    "W1|D-10|21429|L01": "correcto",
+    "W1|D-10|21485|L03": "correcto",
+    "W1|D-10|21523|L03": "hallazgo_no_registrado",
+    "W1|D-10|21843|L02": "correcto",
+    "W1|D-11|21533|L01": "correcto",
+    "W1|D-12|22356|L03": "correcto",
+    "W1|D-12|48187|L01": "correcto",
+    "W1|D-13|21034|L01": "correcto",
+    "W1|D-13|21931|L02": "correcto",
+    "W1|D-13|22356|L01": "correcto",
+    "W1|D-14|21985|L02": "correcto",
+    "W1|D-14|22138|L02": "saldo_negativo",
+    "W1|D-16|22356|L03": "correcto",
+    "W1|D-17|21985|L03": "correcto",
+    "W1|D-17|84879|L01": "correcto",
+    "W1|D-18|21535|L03": "correcto",
+    "W1|D-18|22189|L02": "correcto",
+    "W1|D-19|21212|L01": "correcto",
+    "W1|D-19|22112|L01": "correcto",
+    "W1|D-20|20685|L03": "no_conciliable",
+    "W1|D-21|21429|L02": "correcto",
+    "W1|D-21|21523|L03": "diferencia_de_cantidad",
+    "W1|D-22|84836|L01": "correcto",
+    "W1|D-23|48138|L03": "correcto",
+    "W1|D-24|21533|L03": "correcto",
+    "W1|D-24|21791|L02": "correcto",
+    "W1|E-01|20754|L01": "hallazgo_no_registrado",
+    "W1|E-01|22138|L03": "correcto",
+    "W1|E-02|21790|L02": "correcto",
+    "W1|E-03|84836|L01": "atributo_incorrecto",
+    "W1|E-03|84879|L02": "correcto",
+    "W1|E-04|21527|L01": "correcto",
+    "W1|E-04|22147|L02": "correcto",
+    "W1|E-05|21791|L03": "correcto",
+    "W1|E-05|22189|L02": "diferencia_de_cantidad",
+    "W1|E-06|21217|L01": "correcto",
+    "W1|E-06|84050|L02": "correcto",
+    "W1|E-07|82486|L02": "correcto",
+    "W1|E-08|21481|L01": "correcto",
+    "W1|E-09|20685|L02": "correcto",
+    "W1|E-09|21479|L03": "correcto",
+    "W1|E-10|20754|L02": "correcto",
+    "W1|E-10|20914|L01": "correcto",
+    "W1|E-11|22348|L02": "no_contado",
+    "W1|E-11|84991|L01": "no_contado",
+    "W1|E-12|82482|L01": "no_contado",
+    "W1|E-13|21977|L01": "no_contado",
+    "W1|E-14|21527|L01": "no_contado",
+    "W1|E-15|21977|L02": "no_contado",
+    "W1|E-15|84050|L01": "no_contado",
+    "W1|E-16|21733|L02": "no_contado",
+    "W1|E-16|22114|L01": "no_contado",
+    "W1|E-17|22083|L01": "no_contado",
+    "W1|E-18|20727|L03": "no_contado",
+    "W1|E-19|84992|L02": "no_contado",
+    "W1|E-20|84946|L01": "no_contado",
+    "W1|E-20|84992|L03": "no_contado",
+    "W1|E-21|21485|L01": "no_contado",
+    "W1|E-21|21622|L01": "no_contado",
+    "W1|E-21|22111|L03": "no_contado",
+    "W1|E-22|21622|L03": "no_contado",
+    "W1|E-22|21754|L02": "no_contado",
+    "W1|E-22|22138|L02": "no_contado",
+    "W1|E-23|22086|L02": "no_contado",
+    "W1|E-23|22147|L02": "no_contado",
+    "W1|E-24|22114|L02": "no_contado",
+    "W1|E-24|82486|L03": "no_contado"
+  },
+  "posiciones": {
+    "W1|A-01": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": true
+    },
+    "W1|A-02": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": true
+    },
+    "W1|A-03": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A-04": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A-05": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A-06": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A-07": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A-08": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A-09": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A-10": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A-11": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A-12": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A-13": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A-14": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A-15": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A-16": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A-17": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A-18": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A-19": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A-20": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A-21": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A-22": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A-23": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A-24": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-01": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-02": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-03": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-04": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|B-05": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-06": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-07": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-08": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|B-09": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-10": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-11": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|B-12": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-13": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-14": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|B-15": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": true
+    },
+    "W1|B-16": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|B-17": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-18": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-19": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-20": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-21": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|B-22": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-23": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|B-24": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|C-01": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|C-02": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|C-03": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|C-04": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|C-05": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|C-06": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|C-07": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": true
+    },
+    "W1|C-08": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|C-09": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|C-10": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|C-11": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|C-12": {
+      "avance": "parcial",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|C-13": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|C-14": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|C-15": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|C-16": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|C-17": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|C-18": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|C-19": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|C-20": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|C-21": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|C-22": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|C-23": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|C-24": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|D-01": {
+      "avance": "parcial",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|D-02": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|D-03": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|D-04": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|D-05": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|D-06": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": true
+    },
+    "W1|D-07": {
+      "avance": "parcial",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|D-08": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|D-09": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|D-10": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|D-11": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|D-12": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|D-13": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|D-14": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|D-15": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": true
+    },
+    "W1|D-16": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|D-17": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|D-18": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|D-19": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|D-20": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|D-21": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|D-22": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|D-23": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|D-24": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|E-01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|E-02": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|E-03": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|E-04": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|E-05": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|E-06": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|E-07": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|E-08": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|E-09": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|E-10": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|E-11": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|E-12": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|E-13": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|E-14": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|E-15": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|E-16": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|E-17": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|E-18": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|E-19": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|E-20": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|E-21": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|E-22": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|E-23": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|E-24": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [
+    {
+      "tipo": "entre_lotes",
+      "grupo": "W1|A-23|82486|UN",
+      "k": "109",
+      "provisional": true
+    },
+    {
+      "tipo": "entre_lotes",
+      "grupo": "W1|B-16|84946|UN",
+      "k": "105",
+      "provisional": true
+    },
+    {
+      "tipo": "entre_lotes",
+      "grupo": "W1|C-20|21181|UN",
+      "k": "5",
+      "provisional": false
+    },
+    {
+      "tipo": "entre_posiciones",
+      "grupo": "W1|20754|L01|UN",
+      "k": "1",
+      "provisional": false
+    },
+    {
+      "tipo": "entre_posiciones",
+      "grupo": "W1|21523|L03|UN",
+      "k": "2",
+      "provisional": false
+    },
+    {
+      "tipo": "entre_posiciones",
+      "grupo": "W1|21931|L02|UN",
+      "k": "4",
+      "provisional": false
+    },
+    {
+      "tipo": "entre_posiciones",
+      "grupo": "W1|21985|L01|UN",
+      "k": "1",
+      "provisional": false
+    },
+    {
+      "tipo": "entre_posiciones",
+      "grupo": "W1|22086|L03|UN",
+      "k": "5",
+      "provisional": true
+    }
+  ],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "prioridad": [
+    {
+      "registro": "W1|A-23|82486|L01",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W1|A-23|82486|L09",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W1|B-16|84946|L01",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W1|B-16|84946|L09",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W1|C-13|22355|L02",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W1|B-11|21843|L01",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W1|C-21|22086|L01",
+      "nivel": "media"
+    },
+    {
+      "registro": "W1|A-16|21535|L02",
+      "nivel": "media"
+    },
+    {
+      "registro": "W1|A-13|21535|L03",
+      "nivel": "media"
+    },
+    {
+      "registro": "W1|B-08|22348|L02",
+      "nivel": "media"
+    },
+    {
+      "registro": "W1|A-04|22086|L03",
+      "nivel": "media"
+    },
+    {
+      "registro": "W1|A-21|22086|L03",
+      "nivel": "media"
+    },
+    {
+      "registro": "W1|C-14|21481|L03",
+      "nivel": "media"
+    },
+    {
+      "registro": "W1|C-19|21080|L02",
+      "nivel": "media"
+    },
+    {
+      "registro": "W1|B-14|21931|L02",
+      "nivel": "baja"
+    },
+    {
+      "registro": "W1|D-02|21931|L02",
+      "nivel": "baja"
+    },
+    {
+      "registro": "W1|A-14|21985|L01",
+      "nivel": "baja"
+    },
+    {
+      "registro": "W1|B-04|21232|L01",
+      "nivel": "baja"
+    },
+    {
+      "registro": "W1|A-20|84879|L03",
+      "nivel": "baja"
+    },
+    {
+      "registro": "W1|D-10|21523|L03",
+      "nivel": "baja"
+    },
+    {
+      "registro": "W1|D-21|21523|L03",
+      "nivel": "baja"
+    },
+    {
+      "registro": "W1|C-20|21181|L02",
+      "nivel": "baja"
+    },
+    {
+      "registro": "W1|C-20|21181|L09",
+      "nivel": "baja"
+    },
+    {
+      "registro": "W1|C-16|21985|L01",
+      "nivel": "baja"
+    },
+    {
+      "registro": "W1|D-09|21790|L02",
+      "nivel": "baja"
+    },
+    {
+      "registro": "W1|A-17|20754|L01",
+      "nivel": "baja"
+    },
+    {
+      "registro": "W1|E-01|20754|L01",
+      "nivel": "baja"
+    },
+    {
+      "registro": "W1|E-05|22189|L02",
+      "nivel": "baja"
+    },
+    {
+      "registro": "W1|C-17|21755|L03",
+      "nivel": "baja"
+    }
+  ],
+  "diferencias": {
+    "cantidad": {
+      "UN": {
+        "sobrantes": "263",
+        "faltantes": "-327",
+        "neta": "-64",
+        "absoluta": "590"
+      }
+    },
+    "valor": {
+      "sobrantes": "4028.3",
+      "faltantes": "-5069.04",
+      "neta": "-1040.74",
+      "absoluta": "9097.34"
+    },
+    "cobertura": {
+      "sobrantes": {
+        "numerador": "13",
+        "denominador": "13"
+      },
+      "faltantes": {
+        "numerador": "16",
+        "denominador": "16"
+      },
+      "neta": {
+        "numerador": "29",
+        "denominador": "29"
+      },
+      "absoluta": {
+        "numerador": "29",
+        "denominador": "29"
+      }
+    },
+    "moneda": "USD"
+  },
+  "inventaristas": {
+    "counter_id": [
+      {
+        "codigo": "INV-01",
+        "contados": 41,
+        "posiciones": 26,
+        "evaluados": 38,
+        "correctos": 27,
+        "correctos_estricto": 27
+      },
+      {
+        "codigo": "INV-02",
+        "contados": 55,
+        "posiciones": 30,
+        "evaluados": 52,
+        "correctos": 48,
+        "correctos_estricto": 48
+      },
+      {
+        "codigo": "INV-03",
+        "contados": 40,
+        "posiciones": 23,
+        "evaluados": 39,
+        "correctos": 35,
+        "correctos_estricto": 35
+      },
+      {
+        "codigo": "INV-04",
+        "contados": 36,
+        "posiciones": 22,
+        "evaluados": 34,
+        "correctos": 30,
+        "correctos_estricto": 30
+      },
+      {
+        "codigo": null,
+        "contados": 9,
+        "posiciones": 7,
+        "evaluados": 8,
+        "correctos": 5,
+        "correctos_estricto": 5
+      }
+    ],
+    "team_id": [
+      {
+        "codigo": "EQ-A",
+        "contados": 96,
+        "posiciones": 55,
+        "evaluados": 90,
+        "correctos": 75,
+        "correctos_estricto": 75
+      },
+      {
+        "codigo": "EQ-B",
+        "contados": 82,
+        "posiciones": 49,
+        "evaluados": 78,
+        "correctos": 68,
+        "correctos_estricto": 68
+      },
+      {
+        "codigo": null,
+        "contados": 3,
+        "posiciones": 2,
+        "evaluados": 3,
+        "correctos": 2,
+        "correctos_estricto": 2
+      }
+    ]
+  },
+  "atributos": {
+    "W1|A-03|21985|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-03|22083|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-03|22111|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-04|22086|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-04|82483|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-05|21232|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-05|21481|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-06|21479|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-07|21429|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-08|82482|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-09|21479|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-09|22083|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-10|22356|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-11|20914|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-11|48138|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-11|84992|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-12|21985|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-13|21535|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-14|21985|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-15|37503|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-15|84992|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-16|21523|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-16|21535|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-17|20754|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-18|21181|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-18|22114|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-19|22196|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-20|21790|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-20|84879|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-21|21755|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-21|22086|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-21|22125|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-22|21181|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-22|21843|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-23|21755|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-23|82486|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-23|82486|L09": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-24|20754|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|A-24|22352|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-01|22112|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-01|22114|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-02|21175|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-03|20685|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-03|21790|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-03|22356|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-04|21232|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-05|20724|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-05|22125|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-05|22147|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-06|21485|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-06|84050|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-06|84378|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-07|20914|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-07|21790|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-07|82483|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-08|20754|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-08|22348|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-09|22138|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-09|22348|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-10|21181|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-10|21479|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-10|84050|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-11|21843|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-11|22196|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-12|21790|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-13|21791|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-13|22196|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-13|84836|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-14|21479|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-14|21931|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-14|82483|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-16|84050|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-16|84946|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-16|84946|L09": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-17|22196|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-17|48187|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-18|48138|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-18|84992|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-19|21181|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-19|21843|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-19|84378|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-20|21217|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-21|82483|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-22|82482|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-23|21533|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-23|21733|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-23|84879|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-24|21733|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|B-24|22125|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-01|21034|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-01|21533|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-02|84879|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-03|21485|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-03|22355|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-04|20724|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-04|22139|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-05|20685|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-06|21622|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-06|21843|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-08|21755|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-09|84378|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-10|84378|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-11|21790|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-12|21533|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-13|21181|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-13|22355|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-14|20724|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-14|21481|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-15|21790|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-15|84946|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-16|21985|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-17|21755|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-18|82483|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-19|21080|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-19|21217|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-19|22149|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-20|21181|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-20|21181|L09": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-20|21479|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-21|22086|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-22|21034|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-22|22147|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-22|48187|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-23|21217|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-23|84836|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|C-24|21533|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-01|21481|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-02|21931|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-03|21212|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-03|21479|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-03|22196|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-04|20724|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-04|22348|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-05|22086|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-05|84836|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-07|22138|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-07|22149|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-08|21527|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-08|22112|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-08|22356|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-09|21790|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-10|21429|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-10|21485|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-10|21523|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-10|21843|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-11|21533|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-12|22356|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-12|48187|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-13|21034|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-13|21931|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-13|22356|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-14|21985|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-14|22138|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-16|22356|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-17|21985|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-17|84879|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-18|21535|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-18|22189|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-19|21212|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-19|22112|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-20|20685|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-21|21429|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-21|21523|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-22|84836|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-23|48138|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-24|21533|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|D-24|21791|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-01|20754|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-01|22138|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-02|21790|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-03|84836|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-03|84879|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-04|21527|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-04|22147|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-05|21791|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-05|22189|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-06|21217|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-06|84050|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-07|82486|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-08|21481|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-09|20685|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-09|21479|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-10|20754|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-10|20914|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-11|22348|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-11|84991|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-12|82482|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-13|21977|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-14|21527|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-15|21977|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-15|84050|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-16|21733|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-16|22114|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-17|22083|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-18|20727|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-19|84992|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-20|84946|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-20|84992|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-21|21485|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-21|21622|L01": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-21|22111|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-22|21622|L03": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-22|21754|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-22|22138|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-23|22086|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-23|22147|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-24|22114|L02": {
+      "lot": "si",
+      "expiry": "no"
+    },
+    "W1|E-24|82486|L03": {
+      "lot": "si",
+      "expiry": "no"
+    }
+  },
+  "atributos_no_determinados": {},
+  "lotes_ignorados": []
+}

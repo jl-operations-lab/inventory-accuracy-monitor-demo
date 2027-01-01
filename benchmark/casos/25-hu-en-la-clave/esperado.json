@@ -1,0 +1,52 @@
+{
+  "descripcion": "Dos unidades de almacén del mismo lote en una posición. Con HU activada son dos registros, no un duplicado.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ira": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "cumplimiento": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "avance_registros": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "19",
+        "denominador": "20"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01|HU1": "correcto",
+    "W1|A01|P001|L01|HU2": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

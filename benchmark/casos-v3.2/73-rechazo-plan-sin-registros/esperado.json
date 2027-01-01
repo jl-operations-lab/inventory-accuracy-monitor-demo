@@ -1,0 +1,7 @@
+{
+  "descripcion": "V32-04. Como en la v3.1, el plan activa el vencimiento y exige la columna aunque no haya registros ni conteos.",
+  "rechazado": {
+    "archivo": "sistema",
+    "columna": "expiry_date"
+  }
+}

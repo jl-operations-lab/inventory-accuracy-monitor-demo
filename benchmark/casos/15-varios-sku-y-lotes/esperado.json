@@ -1,0 +1,71 @@
+{
+  "descripcion": "Tres SKU y cuatro lotes en una posición, un producto sin lote y un código con ceros a la izquierda.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "3",
+      "denominador": "5"
+    },
+    "ira": {
+      "numerador": "3",
+      "denominador": "5"
+    },
+    "ila_estricto": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ila": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "cumplimiento": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "avance_registros": {
+      "numerador": "5",
+      "denominador": "5"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "40",
+        "denominador": "44"
+      },
+      "KG": {
+        "numerador": "1.25",
+        "denominador": "1.25"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "diferencia_de_cantidad",
+    "W1|A01|P001|L02": "diferencia_de_cantidad",
+    "W1|A01|P002|L01": "correcto",
+    "W1|A01|000123|": "correcto",
+    "W1|A02|P001|L01": "correcto"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [
+    {
+      "tipo": "entre_lotes",
+      "grupo": "W1|A01|P001|UN",
+      "k": "2",
+      "provisional": false
+    }
+  ],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

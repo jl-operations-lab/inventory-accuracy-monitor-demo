@@ -1,0 +1,7 @@
+{
+  "descripcion": "El plan activa HU y el sistema no trae la columna.",
+  "rechazado": {
+    "archivo": "sistema",
+    "columna": "handling_unit"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "descripcion": "Decisión de JL: 1.234 es un decimal válido, igual a 1,234 y nunca mil doscientos treinta y cuatro.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ira": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ila_estricto": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ila": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "cumplimiento": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "avance_registros": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "exactitud_unidades": {
+      "KG": {
+        "numerador": "1.234",
+        "denominador": "1.234"
+      },
+      "UN": {
+        "numerador": "1.234",
+        "denominador": "1234"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "correcto",
+    "W1|A02|P002|L02": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

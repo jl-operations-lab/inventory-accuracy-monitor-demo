@@ -1,0 +1,63 @@
+{
+  "descripcion": "P001 L01 está en tres posiciones y falta en dos. Dos faltantes no se compensan.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "3"
+    },
+    "ira": {
+      "numerador": "1",
+      "denominador": "3"
+    },
+    "ila_estricto": {
+      "numerador": "1",
+      "denominador": "3"
+    },
+    "ila": {
+      "numerador": "1",
+      "denominador": "3"
+    },
+    "cumplimiento": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "avance_registros": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "57",
+        "denominador": "60"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "correcto",
+    "W1|A02|P001|L01": "diferencia_de_cantidad",
+    "W1|A03|P001|L01": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A03": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

@@ -1,0 +1,69 @@
+{
+  "descripcion": "Tolerancia de 1 unidad o 2%. A01 en el límite de 2%, A02 lo supera, A03 en el límite de 1 unidad, A04 contado en cero nunca se tolera.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "4"
+    },
+    "ira": {
+      "numerador": "2",
+      "denominador": "4"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "4"
+    },
+    "ila": {
+      "numerador": "2",
+      "denominador": "4"
+    },
+    "cumplimiento": {
+      "numerador": "4",
+      "denominador": "4"
+    },
+    "avance_registros": {
+      "numerador": "4",
+      "denominador": "4"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "401",
+        "denominador": "412"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "correcto",
+    "W1|A02|P002|L02": "diferencia_de_cantidad",
+    "W1|A03|P003|L03": "correcto",
+    "W1|A04|P004|L04": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A03": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A04": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

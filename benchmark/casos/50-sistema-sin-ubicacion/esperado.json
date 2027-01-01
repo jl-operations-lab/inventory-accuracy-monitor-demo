@@ -1,0 +1,62 @@
+{
+  "descripcion": "MOT-01. Una fila del sistema sin ubicación y otra sin almacén van a cuarentena. No pertenecen a ninguna posición, así que no alteran los indicadores.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ira": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ila_estricto": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ila": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "cumplimiento": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "avance_registros": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "10",
+        "denominador": "10"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "correcto"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [
+    {
+      "archivo": "sistema",
+      "fila": 3,
+      "motivo": "atributo_ausente"
+    },
+    {
+      "archivo": "sistema",
+      "fila": 4,
+      "motivo": "atributo_ausente"
+    }
+  ],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

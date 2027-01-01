@@ -1,0 +1,76 @@
+{
+  "descripcion": "AUD-02. 5 y 5.00 son el mismo costo, así que el hallazgo de P001 lo toma.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ira": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ila_estricto": {
+      "numerador": "1",
+      "denominador": "3"
+    },
+    "ila": {
+      "numerador": "1",
+      "denominador": "3"
+    },
+    "cumplimiento": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "avance_registros": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "10",
+        "denominador": "17"
+      }
+    },
+    "exactitud_valor": {
+      "numerador": "50",
+      "denominador": "85"
+    }
+  },
+  "registros": {
+    "W1|A01|P001|L01": "diferencia_de_cantidad",
+    "W1|A02|P001|L02": "correcto",
+    "W1|A03|P001|L03": "hallazgo_no_registrado"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A03": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "prioridad": [
+    {
+      "registro": "W1|A01|P001|L01",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W1|A03|P001|L03",
+      "nivel": "alta"
+    }
+  ]
+}

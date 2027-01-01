@@ -1,0 +1,58 @@
+{
+  "descripcion": "Inventario completamente correcto.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "ira": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "ila_estricto": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "ila": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "cumplimiento": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "avance_registros": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "23",
+        "denominador": "23"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "correcto",
+    "W1|A01|P002|L02": "correcto",
+    "W1|A02|P003|L03": "correcto"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

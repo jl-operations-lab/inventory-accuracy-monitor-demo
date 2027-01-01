@@ -1,0 +1,7 @@
+{
+  "descripcion": "AUD-04. Una fila del plan activa el vencimiento y otra no.",
+  "rechazado": {
+    "archivo": "plan",
+    "columna": "verify_expiry"
+  }
+}

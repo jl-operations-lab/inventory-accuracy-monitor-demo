@@ -1,0 +1,100 @@
+{
+  "descripcion": "BEN-01. Dos empates entre almacenes, por valor 5 y 2, que cruzan el 80% y el 95% de 50. Decide la posición, no el almacén. Los costos son simulados.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "5"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "5"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "5"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "5"
+    },
+    "cumplimiento": {
+      "numerador": "5",
+      "denominador": "5"
+    },
+    "avance_registros": {
+      "numerador": "5",
+      "denominador": "5"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "16",
+        "denominador": "43"
+      }
+    },
+    "exactitud_valor": {
+      "numerador": "29",
+      "denominador": "79"
+    }
+  },
+  "registros": {
+    "W1|A01|P001|L01": "diferencia_de_cantidad",
+    "W1|B01|P002|L02": "diferencia_de_cantidad",
+    "W1|B02|P003|L03": "diferencia_de_cantidad",
+    "W2|A02|P004|L04": "diferencia_de_cantidad",
+    "W2|A03|P005|L05": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|B01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|B02": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W2|A02": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W2|A03": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "prioridad": [
+    {
+      "registro": "W1|A01|P001|L01",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W2|A02|P004|L04",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W1|B01|P002|L02",
+      "nivel": "media"
+    },
+    {
+      "registro": "W2|A03|P005|L05",
+      "nivel": "media"
+    },
+    {
+      "registro": "W1|B02|P003|L03",
+      "nivel": "baja"
+    }
+  ]
+}

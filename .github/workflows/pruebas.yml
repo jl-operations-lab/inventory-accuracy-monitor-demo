@@ -1,0 +1,57 @@
+name: Pruebas del motor y dashboard
+
+on:
+  push:
+    branches: [main, 'codex/**']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  pruebas:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar motor y dependencias de prueba
+        run: python -m pip install -r requirements.txt -e ".[dev]"
+      - name: Verificar benchmark congelado
+        run: python benchmark/control.py
+      - name: Probar motor y dashboard
+        run: python -m pytest -q
+      - name: Comprobar que el iniciador local solo escuche en el propio equipo
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          python -m venv --system-site-packages .venv
+          $p = Start-Process cmd -ArgumentList '/c', 'iniciar-local.cmd --server.port 8771' -PassThru -NoNewWindow
+          try {
+            $c = $null
+            foreach ($i in 1..60) {
+              $c = Get-NetTCPConnection -State Listen -LocalPort 8771 -ErrorAction SilentlyContinue
+              if ($c) { break }
+              Start-Sleep -Milliseconds 500
+            }
+            if (-not $c) { throw 'La aplicación no inició.' }
+            $c | Format-Table LocalAddress, LocalPort
+            if ($c | Where-Object { $_.LocalAddress -notin '127.0.0.1', '::1' }) { throw 'Escucha fuera del equipo.' }
+            $r = Invoke-WebRequest http://localhost:8771/_stcore/health -TimeoutSec 20
+            if ($r.StatusCode -ne 200) { throw 'La aplicación no respondió.' }
+          } finally { taskkill /T /F /PID $p.Id }
+      - name: Capturar las dos vistas con la demo
+        if: runner.os == 'Linux'
+        run: python scripts/capturas_dashboard.py capturas
+      - name: Publicar capturas de la aplicación
+        if: runner.os == 'Linux'
+        uses: actions/upload-artifact@v4
+        with:
+          name: capturas-dashboard
+          path: capturas/*.png
+          if-no-files-found: error

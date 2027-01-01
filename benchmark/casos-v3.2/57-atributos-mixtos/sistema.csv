@@ -1,0 +1,5 @@
+warehouse,location,sku,lot,uom,system_qty,snapshot_date,expiry_date,requires_lot,requires_expiry
+W1,A01,P001,L01,UN,10,2026-12-30,2027-06-30,si,si
+W1,A01,P002,L02,UN,5,2026-12-30,2027-06-30,si,si
+W1,A02,P003,,UN,8,2026-12-30,,no,no
+W1,A02,P004,L04,UN,6,2026-12-30,,si,no

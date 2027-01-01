@@ -1,0 +1,3 @@
+warehouse,location,sku,lot,uom,system_qty,snapshot_date,unit_cost
+W1,A01,P002,L02,UN,10,2026-12-30,2
+W1,,P001,L01,UN,4,2026-12-30,5

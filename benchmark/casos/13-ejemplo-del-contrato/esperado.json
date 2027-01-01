@@ -1,0 +1,103 @@
+{
+  "descripcion": "Ejemplo completo del contrato v3.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "5",
+      "denominador": "7"
+    },
+    "ira": {
+      "numerador": "5",
+      "denominador": "7"
+    },
+    "ila_estricto": {
+      "numerador": "2",
+      "denominador": "5"
+    },
+    "ila": {
+      "numerador": "2",
+      "denominador": "5"
+    },
+    "cumplimiento": {
+      "numerador": "5",
+      "denominador": "8"
+    },
+    "avance_registros": {
+      "numerador": "7",
+      "denominador": "10"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "125",
+        "denominador": "129"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "correcto",
+    "W1|A01|P001|L02": "diferencia_de_cantidad",
+    "W1|A01|P002|L03": "correcto",
+    "W1|B01|P001|L01": "correcto",
+    "W1|B01|P001|L02": "hallazgo_no_registrado",
+    "W1|B02|P003|L04": "saldo_negativo",
+    "W1|C01|P005|L06": "no_contado",
+    "W1|C02|P002|L07": "correcto",
+    "W1|C02|P006|L08": "no_contado",
+    "W1|C03|P007|L09": "no_contado",
+    "W1|D01|P004|L05": "correcto"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": true
+    },
+    "W1|B01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|B02": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|C01": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|C02": {
+      "avance": "parcial",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|C03": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|D01": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [
+    {
+      "tipo": "entre_posiciones",
+      "grupo": "W1|P001|L02|UN",
+      "k": "2",
+      "provisional": false
+    }
+  ],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

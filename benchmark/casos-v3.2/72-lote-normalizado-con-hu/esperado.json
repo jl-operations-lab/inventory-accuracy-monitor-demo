@@ -1,0 +1,112 @@
+{
+  "descripcion": "V32-03. El campo de lote sigue en la clave, vacío, y la HU conserva su lugar.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ira": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "cumplimiento": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "avance_registros": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "14",
+        "denominador": "15"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001||HU1": "correcto",
+    "W1|A01|P001||HU2": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "diferencias": {
+    "cantidad": {
+      "UN": {
+        "sobrantes": "0",
+        "faltantes": "-1",
+        "neta": "-1",
+        "absoluta": "1"
+      }
+    },
+    "valor": {
+      "sobrantes": "0",
+      "faltantes": null,
+      "neta": null,
+      "absoluta": null
+    },
+    "cobertura": {
+      "sobrantes": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "faltantes": {
+        "numerador": "0",
+        "denominador": "1"
+      },
+      "neta": {
+        "numerador": "0",
+        "denominador": "1"
+      },
+      "absoluta": {
+        "numerador": "0",
+        "denominador": "1"
+      }
+    },
+    "moneda": null
+  },
+  "inventaristas": {
+    "counter_id": null,
+    "team_id": null
+  },
+  "atributos": {
+    "W1|A01|P001||HU1": {
+      "lot": "no",
+      "expiry": "sin_declarar"
+    },
+    "W1|A01|P001||HU2": {
+      "lot": "no",
+      "expiry": "sin_declarar"
+    }
+  },
+  "atributos_no_determinados": {},
+  "lotes_ignorados": [
+    {
+      "archivo": "sistema",
+      "fila": 2
+    },
+    {
+      "archivo": "conteo",
+      "fila": 3
+    }
+  ]
+}

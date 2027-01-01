@@ -1,0 +1,81 @@
+{
+  "descripcion": "AUD-03. A01 va a cuarentena. No se exige vencimiento si se contó cero (A02), si falta contar (A03) o si el saldo es cero (A04).",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "3"
+    },
+    "ira": {
+      "numerador": "1",
+      "denominador": "3"
+    },
+    "ila_estricto": {
+      "numerador": "1",
+      "denominador": "3"
+    },
+    "ila": {
+      "numerador": "1",
+      "denominador": "3"
+    },
+    "cumplimiento": {
+      "numerador": "4",
+      "denominador": "5"
+    },
+    "avance_registros": {
+      "numerador": "4",
+      "denominador": "5"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "10",
+        "denominador": "24"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "en_cuarentena",
+    "W1|A02|P002|L02": "diferencia_de_cantidad",
+    "W1|A03|P003|L03": "no_contado",
+    "W1|A04|P004|L04": "diferencia_de_cantidad",
+    "W1|A05|P005|L05": "correcto"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A03": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A04": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A05": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [
+    {
+      "archivo": "sistema",
+      "fila": 2,
+      "motivo": "atributo_ausente"
+    }
+  ],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

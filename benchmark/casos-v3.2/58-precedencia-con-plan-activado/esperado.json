@@ -1,0 +1,118 @@
+{
+  "descripcion": "M-01. El plan activa el vencimiento. El SKU con «no» prevalece; el SKU vacío sigue al plan.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "3"
+    },
+    "ira": {
+      "numerador": "1",
+      "denominador": "3"
+    },
+    "ila_estricto": {
+      "numerador": "1",
+      "denominador": "3"
+    },
+    "ila": {
+      "numerador": "1",
+      "denominador": "3"
+    },
+    "cumplimiento": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "avance_registros": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "30",
+        "denominador": "30"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "atributo_incorrecto",
+    "W1|A02|P002|L02": "correcto",
+    "W1|A03|P003|L03": "atributo_incorrecto"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A03": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "diferencias": {
+    "cantidad": {
+      "UN": {
+        "sobrantes": "0",
+        "faltantes": "0",
+        "neta": "0",
+        "absoluta": "0"
+      }
+    },
+    "valor": {
+      "sobrantes": "0",
+      "faltantes": "0",
+      "neta": "0",
+      "absoluta": "0"
+    },
+    "cobertura": {
+      "sobrantes": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "faltantes": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "neta": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "absoluta": {
+        "numerador": "0",
+        "denominador": "0"
+      }
+    },
+    "moneda": null
+  },
+  "inventaristas": {
+    "counter_id": null,
+    "team_id": null
+  },
+  "atributos": {
+    "W1|A01|P001|L01": {
+      "lot": "sin_declarar",
+      "expiry": "si"
+    },
+    "W1|A02|P002|L02": {
+      "lot": "sin_declarar",
+      "expiry": "no"
+    },
+    "W1|A03|P003|L03": {
+      "lot": "sin_declarar",
+      "expiry": "si"
+    }
+  },
+  "atributos_no_determinados": {},
+  "lotes_ignorados": []
+}

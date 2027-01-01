@@ -1,0 +1,64 @@
+{
+  "descripcion": "Extensión de MOT-01. El único costo de P001 está en una fila sin ubicación: no se usa para el hallazgo y el valor queda en N/D.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ira": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "cumplimiento": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "avance_registros": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "10",
+        "denominador": "13"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P002|L02": "correcto",
+    "W1|A01|P001|L03": "hallazgo_no_registrado"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [
+    {
+      "archivo": "sistema",
+      "fila": 3,
+      "motivo": "atributo_ausente"
+    }
+  ],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "prioridad": [
+    {
+      "registro": "W1|A01|P001|L03",
+      "nivel": "alta"
+    }
+  ]
+}

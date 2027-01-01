@@ -1,0 +1,69 @@
+{
+  "descripcion": "MOT-02. A la línea contada le faltan el lote y el vencimiento: se informan los dos motivos.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ira": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ila_estricto": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ila": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "cumplimiento": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "avance_registros": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "5",
+        "denominador": "5"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "no_contado",
+    "W1|A01|P001|": "en_cuarentena",
+    "W1|A02|P002|L02": "correcto"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "parcial",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [
+    {
+      "archivo": "conteo",
+      "fila": 2,
+      "motivo": "atributo_ausente"
+    },
+    {
+      "archivo": "conteo",
+      "fila": 2,
+      "motivo": "lote_omitido"
+    }
+  ],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

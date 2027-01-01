@@ -1,0 +1,138 @@
+{
+  "descripcion": "M-01. Sin el lote, dos filas comparten clave: en el sistema (A01) y en el conteo (A02). No se suman.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "cumplimiento": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "avance_registros": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "exactitud_unidades": {},
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|": "en_cuarentena",
+    "W1|A02|P002|": "en_cuarentena"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [
+    {
+      "archivo": "sistema",
+      "fila": 2,
+      "motivo": "clave_duplicada",
+      "columna": null
+    },
+    {
+      "archivo": "sistema",
+      "fila": 3,
+      "motivo": "clave_duplicada",
+      "columna": null
+    },
+    {
+      "archivo": "conteo",
+      "fila": 3,
+      "motivo": "clave_duplicada",
+      "columna": null
+    },
+    {
+      "archivo": "conteo",
+      "fila": 4,
+      "motivo": "clave_duplicada",
+      "columna": null
+    }
+  ],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "diferencias": {
+    "cantidad": {},
+    "valor": {
+      "sobrantes": null,
+      "faltantes": null,
+      "neta": null,
+      "absoluta": null
+    },
+    "cobertura": {
+      "sobrantes": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "faltantes": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "neta": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "absoluta": {
+        "numerador": "0",
+        "denominador": "0"
+      }
+    },
+    "moneda": null
+  },
+  "inventaristas": {
+    "counter_id": null,
+    "team_id": null
+  },
+  "atributos": {
+    "W1|A01|P001|": {
+      "lot": "no",
+      "expiry": "sin_declarar"
+    },
+    "W1|A02|P002|": {
+      "lot": "no",
+      "expiry": "sin_declarar"
+    }
+  },
+  "atributos_no_determinados": {},
+  "lotes_ignorados": [
+    {
+      "archivo": "sistema",
+      "fila": 2
+    },
+    {
+      "archivo": "sistema",
+      "fila": 3
+    },
+    {
+      "archivo": "conteo",
+      "fila": 3
+    },
+    {
+      "archivo": "conteo",
+      "fila": 4
+    }
+  ]
+}

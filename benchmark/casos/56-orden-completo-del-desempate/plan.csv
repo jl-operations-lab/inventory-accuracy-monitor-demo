@@ -1,0 +1,4 @@
+plan_id,cutoff_date,warehouse,location,inspection_status,no_movements_confirmed,use_handling_unit
+PLAN-56,2026-12-30,W1,B01,completa,si,si
+PLAN-56,2026-12-30,W2,A01,completa,si,si
+PLAN-56,2026-12-30,W2,B01,completa,si,si

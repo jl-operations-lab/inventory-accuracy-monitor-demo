@@ -1,0 +1,147 @@
+{
+  "descripcion": "BEN-02. 2027-02-30 y 2027-06-31 no existen. Solo van a cuarentena donde el vencimiento es exigible y hay existencias contadas.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ira": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ila_estricto": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ila": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "cumplimiento": {
+      "numerador": "4",
+      "denominador": "4"
+    },
+    "avance_registros": {
+      "numerador": "4",
+      "denominador": "4"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "4",
+        "denominador": "7"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "en_cuarentena",
+    "W1|A02|P002|L02": "en_cuarentena",
+    "W1|A03|P003|L03": "correcto",
+    "W1|A04|P004|L04": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A03": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A04": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [
+    {
+      "archivo": "sistema",
+      "fila": 2,
+      "motivo": "fecha_invalida",
+      "columna": "expiry_date"
+    },
+    {
+      "archivo": "conteo",
+      "fila": 2,
+      "motivo": "fecha_invalida",
+      "columna": "expiry_date"
+    },
+    {
+      "archivo": "conteo",
+      "fila": 3,
+      "motivo": "fecha_invalida",
+      "columna": "expiry_date"
+    }
+  ],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "diferencias": {
+    "cantidad": {
+      "UN": {
+        "sobrantes": "0",
+        "faltantes": "-3",
+        "neta": "-3",
+        "absoluta": "3"
+      }
+    },
+    "valor": {
+      "sobrantes": "0",
+      "faltantes": null,
+      "neta": null,
+      "absoluta": null
+    },
+    "cobertura": {
+      "sobrantes": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "faltantes": {
+        "numerador": "0",
+        "denominador": "1"
+      },
+      "neta": {
+        "numerador": "0",
+        "denominador": "1"
+      },
+      "absoluta": {
+        "numerador": "0",
+        "denominador": "1"
+      }
+    },
+    "moneda": null
+  },
+  "inventaristas": {
+    "counter_id": null,
+    "team_id": null
+  },
+  "atributos": {
+    "W1|A01|P001|L01": {
+      "lot": "sin_declarar",
+      "expiry": "si"
+    },
+    "W1|A02|P002|L02": {
+      "lot": "sin_declarar",
+      "expiry": "si"
+    },
+    "W1|A03|P003|L03": {
+      "lot": "sin_declarar",
+      "expiry": "no"
+    },
+    "W1|A04|P004|L04": {
+      "lot": "sin_declarar",
+      "expiry": "si"
+    }
+  },
+  "atributos_no_determinados": {},
+  "lotes_ignorados": []
+}

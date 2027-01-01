@@ -1,0 +1,60 @@
+{
+  "descripcion": "AUD-01. El mismo problema entre lotes: el cruce entre HU de L01 no cuenta y con L02 solo se puede compensar 1.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "3"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "3"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "cumplimiento": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "avance_registros": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "1",
+        "denominador": "202"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01|HU1": "diferencia_de_cantidad",
+    "W1|A01|P001|L01|HU2": "diferencia_de_cantidad",
+    "W1|A01|P001|L02|HU3": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [
+    {
+      "tipo": "entre_lotes",
+      "grupo": "W1|A01|P001|UN",
+      "k": "1",
+      "provisional": false
+    }
+  ],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

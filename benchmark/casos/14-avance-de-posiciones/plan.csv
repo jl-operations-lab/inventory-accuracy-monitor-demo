@@ -1,0 +1,5 @@
+plan_id,cutoff_date,warehouse,location,inspection_status,no_movements_confirmed
+PLAN-14,2026-12-30,W1,A01,parcial,si
+PLAN-14,2026-12-30,W1,A02,pendiente,si
+PLAN-14,2026-12-30,W1,A03,pendiente,no
+PLAN-14,2026-12-30,W1,A04,completa,si

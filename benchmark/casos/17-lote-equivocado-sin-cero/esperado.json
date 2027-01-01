@@ -1,0 +1,52 @@
+{
+  "descripcion": "Precisión 2 de JL: se encuentra L02 y nadie confirmó cero en L01. L01 queda no contado, nunca en cero.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "cumplimiento": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "avance_registros": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "0",
+        "denominador": "20"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "no_contado",
+    "W1|A01|P001|L02": "hallazgo_no_registrado"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "parcial",
+      "ila": null,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

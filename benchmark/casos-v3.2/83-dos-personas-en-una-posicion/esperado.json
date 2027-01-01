@@ -1,0 +1,120 @@
+{
+  "descripcion": "M-03. La posición cuenta una vez para cada persona. P002 es correcto solo por tolerancia.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "2"
+    },
+    "ira": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "1"
+    },
+    "ila": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "cumplimiento": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "avance_registros": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "15",
+        "denominador": "16"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "correcto",
+    "W1|A01|P002|L02": "correcto"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "diferencias": {
+    "cantidad": {
+      "UN": {
+        "sobrantes": "1",
+        "faltantes": "0",
+        "neta": "1",
+        "absoluta": "1"
+      }
+    },
+    "valor": {
+      "sobrantes": null,
+      "faltantes": "0",
+      "neta": null,
+      "absoluta": null
+    },
+    "cobertura": {
+      "sobrantes": {
+        "numerador": "0",
+        "denominador": "1"
+      },
+      "faltantes": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "neta": {
+        "numerador": "0",
+        "denominador": "1"
+      },
+      "absoluta": {
+        "numerador": "0",
+        "denominador": "1"
+      }
+    },
+    "moneda": null
+  },
+  "inventaristas": {
+    "counter_id": [
+      {
+        "codigo": "ANA",
+        "contados": 1,
+        "posiciones": 1,
+        "evaluados": 1,
+        "correctos": 1,
+        "correctos_estricto": 1
+      },
+      {
+        "codigo": "LUZ",
+        "contados": 1,
+        "posiciones": 1,
+        "evaluados": 1,
+        "correctos": 1,
+        "correctos_estricto": 0
+      }
+    ],
+    "team_id": null
+  },
+  "atributos": {
+    "W1|A01|P001|L01": {
+      "lot": "sin_declarar",
+      "expiry": "sin_declarar"
+    },
+    "W1|A01|P002|L02": {
+      "lot": "sin_declarar",
+      "expiry": "sin_declarar"
+    }
+  },
+  "atributos_no_determinados": {},
+  "lotes_ignorados": []
+}

@@ -1,0 +1,77 @@
+{
+  "descripcion": "El total del lote coincide, pero dos posiciones están mal. Un tercer sobrante hace parcial la compensación de P002.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "4"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "4"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "3"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "3"
+    },
+    "cumplimiento": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "avance_registros": {
+      "numerador": "4",
+      "denominador": "4"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "77",
+        "denominador": "101"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "diferencia_de_cantidad",
+    "W1|A02|P001|L01": "diferencia_de_cantidad",
+    "W1|A01|P002|L02": "diferencia_de_cantidad",
+    "W1|A03|P002|L02": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A03": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [
+    {
+      "tipo": "entre_posiciones",
+      "grupo": "W1|P001|L01|UN",
+      "k": "10",
+      "provisional": false
+    },
+    {
+      "tipo": "entre_posiciones",
+      "grupo": "W1|P002|L02|UN",
+      "k": "1",
+      "provisional": false
+    }
+  ],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

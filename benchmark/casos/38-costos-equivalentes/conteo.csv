@@ -1,0 +1,4 @@
+warehouse,location,sku,lot,uom,counted_qty,count_date
+W1,A01,P001,L01,UN,6,2026-12-30
+W1,A02,P001,L02,UN,4,2026-12-30
+W1,A03,P001,L03,UN,3,2026-12-30

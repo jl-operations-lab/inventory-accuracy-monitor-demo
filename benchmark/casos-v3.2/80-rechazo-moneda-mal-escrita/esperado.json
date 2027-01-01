@@ -1,0 +1,7 @@
+{
+  "descripcion": "M-02. La moneda debe tener tres letras mayúsculas.",
+  "rechazado": {
+    "archivo": "plan",
+    "columna": "currency"
+  }
+}

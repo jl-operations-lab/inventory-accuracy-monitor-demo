@@ -1,0 +1,4 @@
+# Streamlit Community Cloud instala desde este archivo. "-e ." agrega el motor de src/.
+streamlit==1.69.0
+pandas==3.1.2
+-e .

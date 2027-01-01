@@ -1,0 +1,143 @@
+{
+  "descripcion": "V32-01. Una línea con el lote vacío, con cero (A01) o con cantidad (A02), confirma la inspección. El registro sigue en cuarentena.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ira": {
+      "numerador": "1",
+      "denominador": "1"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "0"
+    },
+    "cumplimiento": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "avance_registros": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "20",
+        "denominador": "20"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|": "en_cuarentena",
+    "W1|A01|P001|L08": "correcto",
+    "W1|A01|P001|L05": "en_cuarentena",
+    "W1|A02|P002|": "en_cuarentena"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": null,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [
+    {
+      "archivo": "sistema",
+      "fila": 2,
+      "motivo": "atributo_ausente",
+      "columna": "lot"
+    },
+    {
+      "archivo": "sistema",
+      "fila": 4,
+      "motivo": "atributo_ausente",
+      "columna": "lot"
+    },
+    {
+      "archivo": "conteo",
+      "fila": 4,
+      "motivo": "lote_ausente_en_sistema",
+      "columna": "lot"
+    },
+    {
+      "archivo": "conteo",
+      "fila": 5,
+      "motivo": "atributo_ausente",
+      "columna": "lot"
+    }
+  ],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "diferencias": {
+    "cantidad": {
+      "UN": {
+        "sobrantes": "0",
+        "faltantes": "0",
+        "neta": "0",
+        "absoluta": "0"
+      }
+    },
+    "valor": {
+      "sobrantes": "0",
+      "faltantes": "0",
+      "neta": "0",
+      "absoluta": "0"
+    },
+    "cobertura": {
+      "sobrantes": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "faltantes": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "neta": {
+        "numerador": "0",
+        "denominador": "0"
+      },
+      "absoluta": {
+        "numerador": "0",
+        "denominador": "0"
+      }
+    },
+    "moneda": null
+  },
+  "inventaristas": {
+    "counter_id": null,
+    "team_id": null
+  },
+  "atributos": {
+    "W1|A01|P001|": {
+      "lot": "si",
+      "expiry": "sin_declarar"
+    },
+    "W1|A01|P001|L08": {
+      "lot": "si",
+      "expiry": "sin_declarar"
+    },
+    "W1|A01|P001|L05": {
+      "lot": "si",
+      "expiry": "sin_declarar"
+    },
+    "W1|A02|P002|": {
+      "lot": "si",
+      "expiry": "sin_declarar"
+    }
+  },
+  "atributos_no_determinados": {},
+  "lotes_ignorados": []
+}

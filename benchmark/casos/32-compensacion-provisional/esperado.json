@@ -1,0 +1,70 @@
+{
+  "descripcion": "Faltan 2 y sobran 2 del mismo lote, pero C01 sigue pendiente con ese SKU: la señal es provisional.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "2"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "2"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "2"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "2"
+    },
+    "cumplimiento": {
+      "numerador": "2",
+      "denominador": "3"
+    },
+    "avance_registros": {
+      "numerador": "2",
+      "denominador": "3"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "18",
+        "denominador": "22"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "diferencia_de_cantidad",
+    "W1|B01|P001|L01": "diferencia_de_cantidad",
+    "W1|C01|P001|L01": "no_contado"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|B01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|C01": {
+      "avance": "pendiente",
+      "ila": null,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [
+    {
+      "tipo": "entre_posiciones",
+      "grupo": "W1|P001|L01|UN",
+      "k": "2",
+      "provisional": true
+    }
+  ],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}

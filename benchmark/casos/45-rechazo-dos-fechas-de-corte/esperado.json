@@ -1,0 +1,7 @@
+{
+  "descripcion": "AUD-04. El plan tiene dos fechas de corte.",
+  "rechazado": {
+    "archivo": "plan",
+    "columna": "cutoff_date"
+  }
+}

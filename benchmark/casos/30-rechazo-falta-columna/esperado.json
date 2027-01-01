@@ -1,0 +1,7 @@
+{
+  "descripcion": "El conteo no trae la columna uom. Se rechaza completo.",
+  "rechazado": {
+    "archivo": "conteo",
+    "columna": "uom"
+  }
+}

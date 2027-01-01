@@ -1,0 +1,3 @@
+plan_id,cutoff_date,warehouse,location,inspection_status,no_movements_confirmed
+PLAN-64,2026-12-30,W1,A01,completa,si
+PLAN-64,2026-12-30,W1,A02,completa,si

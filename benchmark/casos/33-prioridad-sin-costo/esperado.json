@@ -1,0 +1,81 @@
+{
+  "descripcion": "Falta un costo: se ordena por cantidad dentro de cada unidad de medida y no hay exactitud por valor.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "3"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "3"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "3"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "3"
+    },
+    "cumplimiento": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "avance_registros": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "10",
+        "denominador": "20"
+      },
+      "KG": {
+        "numerador": "2",
+        "denominador": "5"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "diferencia_de_cantidad",
+    "W1|A02|P002|L02": "diferencia_de_cantidad",
+    "W1|A03|P003|L03": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|A03": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "prioridad": [
+    {
+      "registro": "W1|A03|P003|L03",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W1|A02|P002|L02",
+      "nivel": "alta"
+    },
+    {
+      "registro": "W1|A01|P001|L01",
+      "nivel": "media"
+    }
+  ]
+}

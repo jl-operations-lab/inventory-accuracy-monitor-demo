@@ -1,0 +1,69 @@
+{
+  "descripcion": "AUD-02. El sistema da dos costos distintos a P001: el del hallazgo no se puede determinar y el valor queda en N/D.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "ira": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "ila_estricto": {
+      "numerador": "2",
+      "denominador": "3"
+    },
+    "ila": {
+      "numerador": "2",
+      "denominador": "3"
+    },
+    "cumplimiento": {
+      "numerador": "3",
+      "denominador": "3"
+    },
+    "avance_registros": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "20",
+        "denominador": "22"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01": "correcto",
+    "W1|A02|P001|L02": "correcto",
+    "W1|A03|P001|L03": "hallazgo_no_registrado"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A02": {
+      "avance": "completa",
+      "ila": 1,
+      "vacia_confirmada": false
+    },
+    "W1|A03": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": [],
+  "prioridad": [
+    {
+      "registro": "W1|A03|P001|L03",
+      "nivel": "alta"
+    }
+  ]
+}

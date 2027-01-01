@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#176B63"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F5F4"
+textColor = "#162C35"
+font = "sans serif"
+
+[server]
+# Sin "address": la demo web debe aceptar conexiones externas. Para uso local, pasar --server.address localhost.
+# En MB. Limita la memoria: la demo web solo tiene 690 MB asegurados.
+maxUploadSize = 5
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"

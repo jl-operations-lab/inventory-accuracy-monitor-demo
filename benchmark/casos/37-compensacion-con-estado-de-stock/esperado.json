@@ -1,0 +1,66 @@
+{
+  "descripcion": "AUD-01. A01 tiene -4 y +4, B01 tiene -2 y +1. Entre posiciones: 2 de A01 hacia B01 y 1 de B01 hacia A01, en total 3.",
+  "rechazado": null,
+  "indicadores": {
+    "ira_estricto": {
+      "numerador": "0",
+      "denominador": "4"
+    },
+    "ira": {
+      "numerador": "0",
+      "denominador": "4"
+    },
+    "ila_estricto": {
+      "numerador": "0",
+      "denominador": "2"
+    },
+    "ila": {
+      "numerador": "0",
+      "denominador": "2"
+    },
+    "cumplimiento": {
+      "numerador": "2",
+      "denominador": "2"
+    },
+    "avance_registros": {
+      "numerador": "4",
+      "denominador": "4"
+    },
+    "exactitud_unidades": {
+      "UN": {
+        "numerador": "20",
+        "denominador": "31"
+      }
+    },
+    "exactitud_valor": null
+  },
+  "registros": {
+    "W1|A01|P001|L01|LIBRE": "diferencia_de_cantidad",
+    "W1|A01|P001|L01|BLOQ": "diferencia_de_cantidad",
+    "W1|B01|P001|L01|LIBRE": "diferencia_de_cantidad",
+    "W1|B01|P001|L01|BLOQ": "diferencia_de_cantidad"
+  },
+  "posiciones": {
+    "W1|A01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    },
+    "W1|B01": {
+      "avance": "completa",
+      "ila": 0,
+      "vacia_confirmada": false
+    }
+  },
+  "compensaciones": [
+    {
+      "tipo": "entre_posiciones",
+      "grupo": "W1|P001|L01|UN",
+      "k": "3",
+      "provisional": false
+    }
+  ],
+  "cuarentena": [],
+  "costos_invalidos": [],
+  "fuera_del_plan": []
+}
