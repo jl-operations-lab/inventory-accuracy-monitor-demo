@@ -2,13 +2,15 @@
 
 Aplicación para evaluar la confiabilidad del inventario a partir de tres archivos CSV: plan de conteo, inventario del sistema y conteo físico.
 
+**[Abrir la demo](https://inventory-accuracy-monitor.streamlit.app/)**. Si está inactiva, puede tardar en despertar.
+
 ![Vista ejecutiva con los datos de demostración](docs/imagenes/vista-ejecutiva.png)
 
 **Estado: MVP revisado.** El cálculo y la interfaz están implementados y probados con datos simulados.
 
 Definición del problema, criterios operacionales y dirección del proyecto: Juan Roco. Desarrollo asistido por Claude y Codex, con auditoría cruzada mediante Claude y ChatGPT, cálculos de control y pruebas de regresión.
 
-No quedan defectos funcionales abiertos identificados en la auditoría. Sigue pendiente validar el uso simultáneo en Streamlit. El detalle está en el [reporte de validación](docs/validacion.md).
+No quedan defectos funcionales abiertos identificados en la auditoría. El uso simultáneo en Streamlit se probó con tres cargas grandes a la vez, sin reinicios. El detalle está en el [reporte de validación](docs/validacion.md).
 
 ## Qué responde
 

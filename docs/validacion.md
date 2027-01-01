@@ -1,6 +1,6 @@
 # Validación y límites
 
-**Conclusión:** no quedan defectos funcionales abiertos identificados en la auditoría, y la aplicación reproduce los resultados esperados del benchmark. Sigue pendiente validar el uso simultáneo en Streamlit. Todo se probó con datos simulados: no demuestra resultados en un almacén real.
+**Conclusión:** no quedan defectos funcionales abiertos identificados en la auditoría, y la aplicación reproduce los resultados esperados del benchmark. El uso simultáneo en Streamlit se probó con tres cargas grandes a la vez, sin reinicios. Todo se probó con datos simulados: no demuestra resultados en un almacén real.
 
 Definición del problema, criterios operacionales y dirección del proyecto: Juan Roco (JL). Desarrollo asistido por Claude y Codex, con auditoría cruzada mediante Claude y ChatGPT, cálculos de control y pruebas de regresión.
 
@@ -54,6 +54,15 @@ Salvedad: la captura de la última verificación no muestra la zona de filtros. 
 - Al exportar, los códigos que Excel podría leer como fórmula, como `-01`, llevan un apóstrofo inicial.
 - No tiene usuarios ni conexión con SAP, y no propone ajustes de inventario.
 
-## Pendiente: uso simultáneo en Streamlit
+## Uso simultáneo en Streamlit
 
-En una prueba en Linux con 72.000 registros por sesión, la aplicación usó 495 MB con una sesión y 1.040 MB con tres simultáneas. Streamlit Community Cloud documenta un mínimo de 690 MB por aplicación, así que varias cargas grandes a la vez pueden reiniciar la demo. Es un riesgo de disponibilidad, no de cálculo. Falta medirlo en el despliegue real.
+El 1 de enero de 2027 se probó la [demo publicada](https://inventory-accuracy-monitor.streamlit.app/) con archivos simulados de 72.000 registros de inventario por sesión:
+
+| Sesiones grandes simultáneas | Tiempo de cálculo por sesión | Reinicios |
+| --- | --- | --- |
+| 1 | 9 segundos | Ninguno |
+| 3 | 26 a 27 segundos | Ninguno |
+
+Al terminar cada prueba, otra sesión con la demostración seguía respondiendo en menos de un segundo. También se revisaron la vista ejecutiva y el detalle en tamaño de computador y de teléfono, con las cifras esperadas.
+
+Streamlit no muestra la memoria usada. En una prueba local en Linux, tres sesiones iguales ocuparon 1.040 MB, y Streamlit Community Cloud documenta un mínimo de 690 MB por aplicación. Por eso no se descarta un reinicio con más cargas grandes a la vez. Es un riesgo de disponibilidad, no de cálculo.
